@@ -1,0 +1,7 @@
+soft link
+hard link
+ls 
+cd
+md
+pwd
+
